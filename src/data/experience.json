@@ -1,0 +1,38 @@
+[
+  {
+    "company": "No Country",
+    "role": "Desarrolladora Frontend · Prácticas",
+    "period": "Ago. — Oct. 2026",
+    "detail": "Desarrollo de SplitFlow, una aplicación para organizar gastos y deudas compartidas, en colaboración con un equipo multidisciplinario y metodología ágil."
+  },
+  {
+    "company": "No Country",
+    "role": "Desarrolladora Frontend · Prácticas",
+    "period": "Mar. — Abr. 2026",
+    "detail": "Desarrollo de una landing page B2B para PLEK con Astro, componentes reutilizables y formularios de captación de leads."
+  },
+  {
+    "company": "MakiSan Tech",
+    "role": "Desarrolladora Frontend · Pasantía",
+    "period": "Abr. 2025 — Feb. 2026",
+    "detail": "Desarrollo de funcionalidades para un sistema de gestión odontológica: pacientes, turnos y odontograma interactivo con React, JavaScript y CSS."
+  },
+  {
+    "company": "FooTalent Group",
+    "role": "QA Tester · Prácticas",
+    "period": "Nov. 2024 — Feb. 2025",
+    "detail": "Aseguramiento de calidad de la plataforma Respawn Events: diseño y ejecución de casos de prueba funcionales, smoke testing y regresión en ClickUp, además del reporte y seguimiento de defectos con el equipo de desarrollo antes de producción."
+  },
+  {
+    "company": "Abogados Martinelli y Asociados",
+    "role": "Secretaria Administrativa",
+    "period": "Feb. 2023 — Actualidad",
+    "detail": "Gestión documental, digitalización de expedientes complejos y control de calidad administrativo. Atención y comunicación directa con clientes, juzgados y colaboradores para resolver incidencias."
+  },
+  {
+    "company": "Asociación Italiana de Socorros Mutuos Pilar",
+    "role": "Instructora de Artes Marciales",
+    "period": "Mar. 2021 — Actualidad",
+    "detail": "Liderazgo de grupos, gestión de imprevistos bajo presión y desarrollo del sitio web oficial de la academia."
+  }
+]
