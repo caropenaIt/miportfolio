@@ -152,5 +152,13 @@
     "tecnologias": ["React JS", "CSS", "GitHub Copilot", "Spring Boot."],
     "web": "https://splitflow-frontend.onrender.com/",
     "repositorio": "https://github.com/No-Country-simulation/S08-26-equipo-29"
+},
+{ "id": 19,
+    "imagen": "assets/HairSaloonV2.png",
+    "nombre": "HairSaloonV2 - Diseño de Interfaz para Sala de Belleza",
+    "descripcion": "Un remake pensando en un proyecto previo de reserva de turnos de peluquería de Hair Saloon para CoderHouse en 2024. Proyecto AI First creado para el Curso Generación T de Streambe(Solo se puede acceder en ambiente de producción, ver README.md del repositorio). Julio - Diciembre 2026.",
+    "tecnologias": ["React JS", "CSS", "GitHub Copilot", "Express 4", "Node.js 22."],
+    "web": null,
+    "repositorio": "https://github.com/caropenaIt/HairSaloonV2-streambe"
 }
 ]

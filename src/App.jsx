@@ -191,7 +191,7 @@ function App() {
           </div>
           <div className="hero__portrait">
             <div className="portrait-frame">
-              <img src="/assets/mi-foto-cv.png" alt="Carolina Alejandra Pena Astigarraga" />
+              <img src="/assets/foto-cv.jpeg" alt="Carolina Alejandra Pena Astigarraga" />
             </div>
             <span className="portrait-note">Frontend <span>+</span> Quality Assurance</span>
             <span className="hero__orbit hero__orbit--one" aria-hidden="true">{"</>"}</span>
